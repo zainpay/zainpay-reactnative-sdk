@@ -1,0 +1,33 @@
+{
+  "name": "zainpay-reactnative-sdk",
+  "version": "1.0.0",
+  "description": "Official Zainpay SDK for React Native. Collection, virtual accounts, payouts, card payments and settlement.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "test": "tsx --test tests/**/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "zainpay",
+    "react-native",
+    "payments",
+    "virtual-account",
+    "payout",
+    "banking",
+    "sdk"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
